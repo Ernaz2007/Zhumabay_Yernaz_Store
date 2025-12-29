@@ -1,0 +1,1 @@
+# Zhumabay_Yernaz_Store
